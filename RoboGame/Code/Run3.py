@@ -3,7 +3,7 @@ from RobotSettings import *
 #Base: drone survey
 
 Robot.settings(straight_speed=300)
-Robot.straight(640)
+Robot.straight(610)
 Robot.settings(straight_speed=950)
 Robot.curve(250,-45)
 Robot.settings(turn_acceleration=800, turn_rate=400)
