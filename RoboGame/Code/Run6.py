@@ -1,0 +1,17 @@
+from RobotSettings import *
+
+Robot.straight(25)
+Robot.turn(50)
+Robot.straight(480)
+Robot.curve(137,40)
+Robot.straight(190)
+Robot.settings(straight_speed=50)
+Robot.straight(80)
+left_hand_motor.run_angle(-300, 300)
+Robot.settings(straight_speed=500)
+Robot.straight(125)
+Robot.turn(-15)
+right_hand_motor.run_angle(300, 50)
+Robot.turn(45)
+Robot.settings(straight_speed=1085, straight_acceleration=1000)
+Robot.straight(700)
