@@ -1,6 +1,6 @@
-from RobotSettings import *
+from RobotSettings import * #import general settings
 
-#Base: drone survey
+#Base: drone survey mission
 
 Robot.settings(straight_speed=300)
 Robot.straight(620)
