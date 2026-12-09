@@ -1,6 +1,6 @@
-from RobotSettings import *
-
 #Base: forest elder, keystone species, leafcutter frenzy and window to the past
+
+from RobotSettings import *
 
 Robot.straight(550)
 right_hand_motor.run_angle(300, 200)
